@@ -1,0 +1,7 @@
+# Сгенерированные данные
+data/*.csv
+data/*.html
+local_data/*.csv
+
+# Node.js зависимости (устанавливаются при сборке образа)
+reporter/node_modules/
